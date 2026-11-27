@@ -33,7 +33,34 @@ By the deadline, your README must have:
 
 - Your name and your scenario.
 - Your live URL.
-- How to run the app: `npm ci`, `npm run dev`, and `npm test`.
+## How to Run the App
+
+1. Clone the repository to your computer.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Install the project dependencies:
+
+```bash
+npm ci
+```
+
+5. Start the development server:
+
+```bash
+npm run dev
+```
+
+6. Open the local URL shown in the terminal, usually `http://localhost:5173/`.
+
+## How to Run Tests
+
+To run the automated tests, enter:
+
+```bash
+npm test
+```
+
+The tests check the application's main heading, main landmark, and Page Not Found screen.
 - A 3-line description of your app.
 
 Your screenshots and answers go in the submission template, which you export as one PDF.
