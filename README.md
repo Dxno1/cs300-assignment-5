@@ -31,8 +31,8 @@ You need Node 24 (any 24.x version; `node --version` starts with `v24`; an npm e
 
 By the deadline, your README must have:
 
-- Your name and your scenario.
-- Your live URL.
+- Daniel Knight Book Catalog
+- https://dxno1.github.io/cs300-assignment-5/books
 ## How to Run the App
 
 1. Clone the repository to your computer.
